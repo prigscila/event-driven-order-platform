@@ -1,0 +1,6 @@
+﻿namespace Domain.Abstractions;
+
+public interface IHandler<T> where T : class
+{
+    Task Handle(T request);
+}
